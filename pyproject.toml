@@ -1,0 +1,10 @@
+[project]
+name = "support-triage-cuda-service"
+version = "0.1.0"
+description = "Internal CUDA-backed support ticket triage inference service"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
